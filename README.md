@@ -14,18 +14,18 @@ Clique no nome do arquivo para visualizar ou baixar o código diretamente:
 
 | Arquivo | Categoria | Descrição / Resumo |
 | :--- | :---: | :--- |
-| 📄 [`InvisibleMode.lua`](./InvisibleMode.lua) | **Utilitário** | Menu com funções de **Modo Invisível** e persistência de estado. |
-| 📄 [`SupremeHub.lua`](./SupremeHub.lua) | **Hub** | Painel completo reunindo múltiplas funcionalidades e scripts. |
-| 📄 [`TurtleSpy.lua`](./TurtleSpy.lua) | **Ferramenta** | Ferramenta de monitoramento e inspeção de eventos (*Remote Spy*). |
-| 📄 [`cs.lua`](./cs.lua) | **Jogo / FPS** | Script personalizado com funções voltadas para CS. |
-| 📄 [`cs2.lua`](./cs2.lua) | **Jogo / FPS** | Versão atualizada/alternativa de script para CS2. |
-| 📄 [`prefect.lua`](./prefect.lua) | **Interface / Config** | Script com configurações otimizadas de desempenho e GUI. |
-| 📄 [`train.lua`](./train.lua) | **Combate / GUI** | Menu com configurações de mira (*Aimbot*) e interface customizada. |
-| 📄 [`main.lua`](./main.lua) | **Principal** | Script base / carregador principal. |
-| 📄 [`script.lua`](./script.lua) | **Geral** | Script auxiliar v1. |
-| 📄 [`script2.lua`](./script2.lua) | **Visual / ESP** | Detecção de aliados com destaque de cores (*Highlight*). |
-| 📄 [`script3.lua`](./script3.lua) | **Geral** | Script auxiliar v3. |
-| 📄 [`z.lua`](./z.lua) | **Diversos** | Script experimental / utilitário rápido. |
+| 📄&nbsp;[`InvisibleMode.lua`](./InvisibleMode.lua) | **Utilitário** | Menu com funções de **Modo Invisível** e persistência de estado. |
+| 📄&nbsp;[`SupremeHub.lua`](./SupremeHub.lua) | **Hub** | Painel completo reunindo múltiplas funcionalidades e scripts. |
+| 📄&nbsp;[`TurtleSpy.lua`](./TurtleSpy.lua) | **Ferramenta** | Ferramenta de monitoramento e inspeção de eventos (*Remote Spy*). |
+| 📄&nbsp;[`cs.lua`](./cs.lua) | **Jogo / FPS** | Script personalizado com funções voltadas para CS. |
+| 📄&nbsp;[`cs2.lua`](./cs2.lua) | **Jogo / FPS** | Versão atualizada/alternativa de script para CS2. |
+| 📄&nbsp;[`prefect.lua`](./prefect.lua) | **Interface / Config** | Script com configurações otimizadas de desempenho e GUI. |
+| 📄&nbsp;[`train.lua`](./train.lua) | **Combate / GUI** | Menu com configurações de mira (*Aimbot*) e interface customizada. |
+| 📄&nbsp;[`main.lua`](./main.lua) | **Principal** | Script base / carregador principal. |
+| 📄&nbsp;[`script.lua`](./script.lua) | **Geral** | Script auxiliar v1. |
+| 📄&nbsp;[`script2.lua`](./script2.lua) | **Visual / ESP** | Detecção de aliados com destaque de cores (*Highlight*). |
+| 📄&nbsp;[`script3.lua`](./script3.lua) | **Geral** | Script auxiliar v3. |
+| 📄&nbsp;[`z.lua`](./z.lua) | **Diversos** | Script experimental / utilitário rápido. |
 
 ---
 
@@ -33,8 +33,8 @@ Clique no nome do arquivo para visualizar ou baixar o código diretamente:
 
 | Pasta / Arquivo | Descrição |
 | :--- | :--- |
-| 📁 [`backups/script2bkp.lua`](./backups/script2bkp.lua) | Cópia de segurança do `script2.lua`. |
-| 🎨 [`assets/2.ico`](./assets/2.ico) | Ícone utilizado nos projetos/executáveis. |
+| 📁&nbsp;[`backups/script2bkp.lua`](./backups/script2bkp.lua) | Cópia de segurança do `script2.lua`. |
+| 🎨&nbsp;[`assets/2.ico`](./assets/2.ico) | Ícone utilizado nos projetos/executáveis. |
 
 ---
 
